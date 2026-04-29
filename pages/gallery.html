@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/footer.css"><link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Мой Сайт</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О нас</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main style="text-align: center; margin-top: 50px;">
+        <div class="task-gallery-container">
+    <div class="task-main-display">
+        <img id="task-current-img" src="../images/i1.webp" alt="Gallery image">
+    </div>
+    
+    <div class="task-controls">
+        <button class="task-btn" onclick="taskChangeImage(-1)">Назад</button>
+        <div class="task-thumbnails">
+            <img class="task-thumb active" src="../images/i1.webp" onclick="taskSetImage(0)" alt="thumb 1">
+            <img class="task-thumb" src="../images/i2.jpeg" onclick="taskSetImage(1)" alt="thumb 2">
+            <img class="task-thumb" src="../images/i3.jpeg" onclick="taskSetImage(2)" alt="thumb 3">
+        </div>
+        <button class="task-btn" onclick="taskChangeImage(1)">Вперед</button>
+    </div>
+</div>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Мой Сайт. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
